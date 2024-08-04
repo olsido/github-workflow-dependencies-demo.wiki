@@ -1,4 +1,10 @@
-# Manual Workflow (.github/workflows/1-manual-workflow-example.yml)
+# Use Case
+
+Manual workflows are essential for tasks that need to be triggered on-demand, such as periodic cleanups or ad-hoc testing. They give developers the flexibility to run workflows whenever necessary, without being tied to specific events like pushes or pull requests.
+
+# Implementation
+
+## Manual Workflow (.github/workflows/1-manual-workflow-example.yml)
 
 To use manual workflows, you need to use the **workflow_dispatch** event.
 
