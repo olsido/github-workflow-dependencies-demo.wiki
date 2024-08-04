@@ -24,7 +24,6 @@ jobs:
       - name: Echo a message  # The name of the step, which describes what the step does
         run: echo "This is a manually triggered workflow!"  # The shell command to execute, which echoes a message to the console
 ```
-
 [View on Gist](https://gist.github.com/olsido/1b1dda3cb84e47f25e0abfdbc994cfed)&nbsp; &nbsp; &nbsp; &nbsp;[View in this repo](https://github.com/olsido/github-workflow-dependencies-demo/blob/develop/.github/workflows/1-manual-workflow-example.yml)
 
 In this example, the workflow is triggered manually via the GitHub UI:
