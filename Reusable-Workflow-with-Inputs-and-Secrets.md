@@ -6,7 +6,7 @@ To create a repository secret, navigate to “Settings” in the top menu, then 
 
 # Implementation
 
-## Parent Workflow (.github/workflows/3-reusable-workflow-with-inputs-and-secrets–parent-workflow.yml)
+## Parent Workflow (.github/workflows/reusable-workflow-with-inputs-and-secrets–parent-workflow.yml)
 
 ```yaml
 name: Reusable Workflow with Inputs and Secrets - Parent Workflow  # The name of the parent workflow for identification
