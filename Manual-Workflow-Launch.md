@@ -4,7 +4,7 @@ Manual workflows are essential for tasks that need to be triggered on-demand, su
 
 # Implementation
 
-## Manual Workflow (.github/workflows/1-manual-workflow-example.yml)
+## Manual Workflow (.github/workflows/manual-workflow-example.yml)
 
 To use manual workflows, you need to use the **workflow_dispatch** event.
 
