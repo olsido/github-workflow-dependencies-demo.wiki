@@ -1,4 +1,4 @@
-# Dependencies Between Workflows in GitHub Actions: 10 Practical Scenarios
+# Dependencies Between Workflows in GitHub Actions
 
 ## Introduction
 
